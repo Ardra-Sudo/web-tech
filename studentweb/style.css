@@ -1,0 +1,47 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f1f1f1ee;
+}
+
+header{
+background:lab(59.88% -18.38 -31.54 / 0.877);
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.nav-menu{
+list-style:none;
+padding:0;
+margin-top:10px;
+}
+
+.nav-menu li{
+display:inline-block;
+margin:0 10px;
+}
+
+.nav-menu a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.nav-menu a:hover{
+text-decoration:underline;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:6px;
+}
+
+footer{
+text-align:center;
+background:#d4e8fa;
+color:white;
+padding:10px;
+}
